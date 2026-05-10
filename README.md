@@ -25,6 +25,14 @@
 | Claude 需要权限确认或要求做选择 | ⚠️ 需要您的介入 | 警示音（Exclamation） | Notification hook + 关键词检测 |
 | Claude 其他通知（如后台任务完成） | 🔔 Claude 通知 | 轻柔提示音（Asterisk） | Notification hook |
 
+### 截图演示
+
+#### 任务完成提示
+<img src="imges/任务完成提示.png" width="1200" alt="任务完成提示">
+
+#### 需要介入提示
+<img src="imges/需要介入提示.png" width="1200" alt="需要介入提示">
+
 **智能去重**：3 秒内只发送一次通知，避免 Stop 和 Notification 同时触发时重复通知。
 
 点击通知 → 自动聚焦到运行 Claude 的终端窗口。
